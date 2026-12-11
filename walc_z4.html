@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Sposoby podłączania styli do strony</title>
+</head>
+<body>
+
+    <h2>Sposoby podłączania styli do strony (skrócone zestawienie).</h2>
+
+    <!-- Punkt 1 -->
+    <h3>1)<u>Zewnętrzny</u> arkusz stylów.</h3>
+    <table border="1" cellspacing="0" cellpadding="5" width="750">
+        <tr>
+            <td>
+                &lt;head&gt;<br>
+                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;link rel="Stylesheet" type="text/css" href="style.css" /&gt;<br>
+                &lt;/head&gt;
+            </td>
+        </tr>
+    </table>
+
+    <!-- Punkt 2 -->
+    <h3>
+        2)Styl <u>lokalny</u> inaczej: (styl wpisany, liniowy, linijkowy, w linii) &nbsp;czyli<br>
+        dopisanie arkusza do wybranego bloku treści strony.
+    </h3>
+    <table border="1" cellspacing="0" cellpadding="5" width="750">
+        <tr>
+            <td>
+                &lt;selektor style="cecha1: wartość1; cecha2: wartość2..."&gt;...&lt;/selektor&gt;
+            </td>
+        </tr>
+    </table>
+
+    <!-- Punkt 3 -->
+    <h3>3)<u>Wewnętrzny</u> arkusz stylów.</h3>
+    <table border="1" cellspacing="0" cellpadding="5" width="750">
+        <tr>
+            <td>
+                &lt;head&gt;<br>
+                <b>&lt;style type="text/css"&gt;</b><br>
+                selektor1 &nbsp;{ cecha: wartość; cecha2: wartość2... }<br>
+                selektor2 &nbsp;{ cecha: wartość; cecha2: wartość2... }<br>
+                <b>&lt;/style&gt;</b><br>
+                &lt;/head&gt;<br><br>
+            </td>
+        </tr>
+    </table>
+
+    <!-- Punkt 4 -->
+    <h3>4)<u>Alternatywny</u> arkusz stylów.</h3>
+    <table border="1" cellspacing="0" cellpadding="5" width="750">
+        <tr>
+            <td>
+                &lt;head&gt;<br>
+                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;link rel="Stylesheet" type="text/css" href="style.css" title="Nazwa domyślna" /&gt;<br>
+                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;link rel="Alternate stylesheet" type="text/css" href="style1.css" title="Nazwa 1" /&gt;<br>
+                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;link rel="Alternate stylesheet" type="text/css" href="style2.css" title="Nazwa 2" /&gt;<br>
+                &lt;/head&gt;
+            </td>
+        </tr>
+    </table>
+
+    <!-- Punkt 5 -->
+    <h3>5)<u>Import</u> arkusza stylów.</h3>
+    <table border="1" cellspacing="0" cellpadding="5" width="750">
+        <tr>
+            <td>
+                &lt;style type="text/css"&gt;<br>
+                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsple trzeciej ramki, podkreślenia kluczowych słów, wcięcia tekstu oraz cienkie czarne obramowania (`border: 1px solid #000000`).
